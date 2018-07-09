@@ -2,8 +2,10 @@ The roadmap shows our future plan, the features may be introduced in future rele
 
 # 1.0.0
 - Integrate with Kubernates
-- Show microservices top graph in UI
+- Show microservices topology graph in UI
 - Support of testing schema from UI
+- Support deployment of Service-Center on multiple Infrastructure
+- Add support for MacOS
 
 # 1.1.0
 - Support semantic version in microservice
