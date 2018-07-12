@@ -5,6 +5,7 @@ The roadmap shows our future plan, the features may be introduced in future rele
 - Show microservices topology graph in UI
 - Support of testing schema from UI
 - Support deployment of Service-Center on multiple Infrastructure
+- Re-design the Service-Center UI
 
 # 1.1.0
 - Support semantic version in microservice
