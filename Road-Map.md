@@ -6,7 +6,6 @@ The roadmap shows our future plan, the features may be introduced in future rele
 - Re-design the Service-Center UI
 
 # 1.1.0
-- Integrate with Kubernates
+- Extend pilot registry
 - Support semantic version in microservice
-- Support consul registry
 - Support deployment of Service-Center on multiple Infrastructure
