@@ -9,3 +9,4 @@ The roadmap shows our future plan, the features may be introduced in future rele
 - Extend pilot registry
 - Support semantic version in microservice
 - Support deployment of Service-Center on multiple Infrastructure
+- More abundant metrics information
