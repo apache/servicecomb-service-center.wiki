@@ -1,1 +1,1 @@
-## Apache ServiceComb Service-Center (Incubating)
+Apache ServiceComb Service-Center (Incubating)
