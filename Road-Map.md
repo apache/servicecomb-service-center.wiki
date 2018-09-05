@@ -7,7 +7,7 @@ The roadmap shows our future plan, the features may be introduced in future rele
  - [x] Support Mac Binaries
 
 # 1.1.0
- - [ ] Extend pilot registry
+ - [x] ServiceCenter client command line tool
  - [ ] Support semantic version in microservice
- - [ ] Support deployment of Service-Center on multiple Infrastructure
+ - [x] Support deployment of Service-Center on multiple Infrastructure
  - [x] More abundant metrics information
