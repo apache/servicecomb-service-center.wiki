@@ -8,6 +8,6 @@ The roadmap shows our future plan, the features may be introduced in future rele
 
 # 1.1.0
  - [x] ServiceCenter command line client
- - [ ] Support semantic version in microservice
+ - [ ] Support multiple data center deployment
  - [x] Support deployment of Service-Center on multiple Infrastructure
  - [x] More abundant metrics information
