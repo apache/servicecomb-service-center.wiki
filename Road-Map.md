@@ -7,7 +7,7 @@ The roadmap shows our future plan, the features may be introduced in future rele
  - [x] Support Mac Binaries
 
 # 1.1.0
- - [x] ServiceCenter command line client
- - [ ] Support multiple data center deployment
+ - [x] Service-Center command line client
+ - [x] Support multiple data center deployment
  - [x] Support deployment of Service-Center on multiple Infrastructure
  - [x] More abundant metrics information
