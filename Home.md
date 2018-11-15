@@ -1,3 +1,3 @@
-Welcome to the incubator-servicecomb-service-center wiki!
+Welcome to the Apache Servicecomb Service Center wiki!
 
 - [Road Map](Road-Map)
