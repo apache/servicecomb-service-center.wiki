@@ -1,3 +1,3 @@
-Welcome to the Apache Servicecomb Service Center wiki!
+Welcome to the Apache ServiceComb Service-Center wiki!
 
 - [Road Map](Road-Map)
