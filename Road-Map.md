@@ -14,5 +14,5 @@ The roadmap shows our future plan, the features may be introduced in future rele
 
 
 # 1.2.0
- - [ ] Kubernates clusters services aggregate
+ - [ ] Multiple Kubernates clusters services aggregate
  - [ ] Hybrid cloud services management
