@@ -11,3 +11,8 @@ The roadmap shows our future plan, the features may be introduced in future rele
  - [x] Support multiple data center deployment
  - [x] Support deployment of Service-Center on multiple Infrastructure
  - [x] More abundant metrics information
+
+
+# 1.2.0
+ - [] Kubernates clusters services aggregate
+ - [] Hybrid clouds services management
