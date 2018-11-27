@@ -1,6 +1,6 @@
 ## Documentation
 
-#### [Design](/apache/servicecomb-service-center/docs/design.md)
+#### [Design](/apache/servicecomb-service-center/tree/master/docs/design.md)
 
 #### [Road Map](Road-Map)
 
