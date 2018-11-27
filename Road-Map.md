@@ -14,7 +14,6 @@ The roadmap shows our future plan, the features may be introduced in future rele
 
 
 # 1.2.0
- - [ ] Multiple Kubernates clusters services aggregate
- - [ ] Hybrid cloud services management
+ - [ ] Alarm center
  - [ ] Governance API
  - [ ] High reliability instance events subscription
