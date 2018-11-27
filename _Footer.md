@@ -1,1 +1,0 @@
-Apache ServiceComb Service-Center
