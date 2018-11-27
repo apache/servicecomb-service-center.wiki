@@ -1,4 +1,4 @@
-## Documentation Index
+## Documentation
 
 #### [Design](/docs/design.md)
 
