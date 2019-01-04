@@ -14,6 +14,6 @@ The roadmap shows our future plan, the features may be introduced in future rele
 
 
 # 1.2.0
- - [ ] Alarm center
+ - [x] Alarm center
  - [ ] Governance API
  - [ ] High reliability instance events subscription
